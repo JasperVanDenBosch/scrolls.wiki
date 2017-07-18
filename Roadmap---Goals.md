@@ -1,3 +1,14 @@
+Filtering
+=========
+
+#### Units
+
+* interface to browse filters, i.e. a list of links to Apps
+* Query object
+* Query factory
+* requires aggregated data from Stats to determine list of values for query, e.g. all apps.
+
+
 Error notification
 ==================
 
