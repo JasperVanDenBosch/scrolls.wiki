@@ -30,6 +30,9 @@ Traffic stats
 * Stats persistence
 * Stats processor / Aggregator
 * Stats interface
+* wishlist:
+    * total number of messages collected (vs stored)
+    * list of unique apps, hosts,
 
 Performance monitoring
 ======================
