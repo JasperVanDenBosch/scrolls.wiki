@@ -10,7 +10,6 @@ Error notification
 * Notification persistence
 * on receiving a message, check filter
 * send notification (`requests` call to webhook configured in conf file)
-* link to detailed message view
 
 Traffic stats
 =============
